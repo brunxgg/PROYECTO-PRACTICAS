@@ -1,0 +1,147 @@
+/* --- LAYOUT GENERAL --- */
+.layout {
+    display: flex;
+    gap: 25px;
+}
+
+/* --- SIDEBAR --- */
+.sidebar {
+    width: 240px;
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 22px;
+    height: calc(100vh - 100px);
+    border: 1px solid #e4e4e4;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 80px;
+}
+
+.sidebar-title {
+    font-size: 19px;
+    font-weight: bold;
+    margin-bottom: 16px;
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar-menu li {
+    padding: 10px 0;
+}
+
+.sidebar-menu a {
+    text-decoration: none;
+    font-weight: 500;
+    color: #333;
+    transition: 0.2s;
+}
+
+.sidebar-menu a:hover {
+    color: #000;
+    padding-left: 4px;
+}
+
+.logout-btn {
+    display: block;
+    margin-top: 25px;
+    padding: 8px 12px;
+    background: #e06a6a;
+    color: white;
+    text-align: center;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+.logout-btn:hover {
+    background: #c95858;
+}
+
+/* --- MAIN CONTENT --- */
+.main-content {
+    flex: 1;
+}
+
+/* --- CARDS --- */
+.card {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 25px;
+    border: 1px solid #eaeaea;
+    box-shadow: 0px 6px 18px rgba(0,0,0,0.05);
+    margin-bottom: 25px;
+}
+
+.panel-title h2 {
+    margin: 0;
+    font-size: 26px;
+    font-weight: 600;
+}
+
+.subtitle {
+    color: #777;
+}
+
+/* --- LISTA DE INCIDENCIAS PENDIENTES --- */
+.pending-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.pending-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 18px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.pending-item:last-child {
+    border-bottom: none;
+}
+
+.pending-info h4 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.pending-info p {
+    margin: 0;
+    color: #666;
+}
+
+/* META */
+.pending-meta {
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.pending-meta span {
+    font-size: 12px;
+    color: #999;
+}
+
+.btn-small {
+    padding: 6px 10px;
+    background: #dfe8ff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 13px;
+    color: #2f4fa8;
+}
+
+.btn-small:hover {
+    background: #c7d7ff;
+}
+
+/* Empty state */
+.empty-box {
+    text-align: center;
+    padding: 30px;
+    color: #888;
+    font-size: 16px;
+}
